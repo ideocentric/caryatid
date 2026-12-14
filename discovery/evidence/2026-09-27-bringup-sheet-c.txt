@@ -7,7 +7,7 @@ caryatid bring-up tally sheet
   DO NOT EDIT THE RUNBOOK TO RECORD A READING, and do not hand-edit this
   sheet's structure. Fix the runbook, regenerate, and the two stay in step.
 
-  Board: ............   Operator: ............   Started: ............
+  Board: 1 (practice board, chosen 2026-12-13)   Operator: Matt   Started: ............
 
   Instruments (per discovery/findings/bench-instruments.yaml):
     meter  Fluke 101, NO current ranges. Current is a shunt voltage.

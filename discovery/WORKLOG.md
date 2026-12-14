@@ -1949,3 +1949,23 @@ C2   same, PLUS a bare link across J3 pins 1 and 2
 read the CV/CC indicator. 🔴 **C1.4's dead 5 V rail is the design working**, not
 a dead boost: R6 holds the enable low and no switch is fitted. C2 is where you
 find out which.
+
+## 2026-12-13: Phase C runs on board 1
+
+**Decision (Matt):** Phase C runs on **board 1**, the practice board, against
+the checkpoint's recommendation of a pristine one. These boards are not for
+sale, and the lesson (keep a pristine board back for first power) is taken for
+future projects. Written on the C sheet's Board line.
+
+**What it means for reading C2.2:** U2 placement is uniform across the batch
+(`u2-placement-orientation`), so board 1's U2 stands for all five.
+- **C2.2 in band** settles U2's orientation for the batch, as planned.
+- **C2.2 dead** is now ambiguous between a rotated U2 and board 1's own handling
+  (snapped rails, hand-fitted BT1). Before calling it rotation, repeat C1 and C2
+  on a pristine board. C1's 100 mA limit keeps that repeat cheap.
+
+**Not taken up:** the sheet generator's missing +3.53 mA CC offset. C1.1 reads
+only the CV/CC indicator, so the offset does not affect it.
+
+**Next step:** run **C1** on board 1: 5.00 V, 100 mA limit in **CC, not OCP**,
+only J1 connected, read the CV/CC indicator. C1.4 at 0 V is correct.
